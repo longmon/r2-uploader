@@ -15,9 +15,6 @@
 ## 界面截图
 
 <div align="center">
-  <img src="docs/screenshots/01-main.png" alt="主界面" width="100%" />
-  <sub>主界面:卡通标题栏、目录前缀、开始/暂停、文件选择区、底部状态栏与上传速率</sub>
-  <br/><br/>
   <img src="docs/screenshots/02-files.png" alt="文件列表" width="100%" />
   <sub>文件列表:上传中 / 等待 / 失败 / 完成分组排序,每项右上角移除,底部状态栏实时速率</sub>
   <br/><br/>
