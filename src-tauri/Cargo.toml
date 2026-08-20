@@ -1,0 +1,24 @@
+[package]
+name = "r2-uploader"
+version = "1.0.0"
+description = "Cloudflare R2 大文件分片上传工具"
+authors = ["you"]
+edition = "2021"
+
+[lib]
+name = "r2_uploader_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rust-s3 = { version = "0.35", default-features = false, features = ["tokio-rustls-tls"] }
+tokio = { version = "1", features = ["full"] }
+futures = "0.3"
+anyhow = "1"
+walkdir = "2"

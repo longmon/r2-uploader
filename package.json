@@ -1,0 +1,21 @@
+{
+  "name": "r2-uploader",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cloudflare R2 大文件分片上传工具 (Tauri)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-dialog": "^2.7.2"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "vite": "^6"
+  }
+}
