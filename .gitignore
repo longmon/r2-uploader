@@ -5,3 +5,5 @@ src-tauri/gen/
 src-tauri/app-icon.svg
 .DS_Store
 *.log
+docs/shots/
+docs/shot.ps1

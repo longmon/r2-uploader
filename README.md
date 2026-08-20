@@ -12,6 +12,19 @@
 - 首启**设置面板**填写 R2 凭证(Account ID / Access Key / Secret / Bucket),保存在本机应用配置目录 (`app_config_dir/r2-config.json`)
 - “测试连接”会实际列出该桶对象以验证凭证可用
 
+## 界面截图
+
+<div align="center">
+  <img src="docs/screenshots/01-main.png" alt="主界面" width="100%" />
+  <sub>主界面:卡通标题栏、目录前缀、开始/暂停、文件选择区、底部状态栏与上传速率</sub>
+  <br/><br/>
+  <img src="docs/screenshots/02-files.png" alt="文件列表" width="100%" />
+  <sub>文件列表:上传中 / 等待 / 失败 / 完成分组排序,每项右上角移除,底部状态栏实时速率</sub>
+  <br/><br/>
+  <img src="docs/screenshots/03-settings.png" alt="设置面板" width="100%" />
+  <sub>设置面板:填写 R2 凭证、分片大小、并发</sub>
+</div>
+
 ## 运行环境要求
 
 - Windows(Rust 目标 `x86_64-pc-windows-msvc`)
